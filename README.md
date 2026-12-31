@@ -3,7 +3,9 @@
 > [!IMPORTANT]
 > RO-19 is a fan project. It is not affiliated with or endorsed by Roblox Corporation.
 
+
 <img src="RO-19-white.png" alt="RO-19" width="750">
+
 
 **RO-19** is a userscript that gives roblox.com a 2019-style look. Made by **Sword**. meow~ :3
 
@@ -14,7 +16,7 @@
 - Restyled Home, Games, Catalog, item, Avatar, Profile, Friends, Groups and Robux pages, which is basically everything
 - A "Show original page" button when you need the real Roblox page
 
-## Install (nrn, not rn)
+## Install 
 
 1. Install [Tampermonkey](https://www.tampermonkey.net/) in your browser.
 2. Create a new script in Tampermonkey.
@@ -29,7 +31,10 @@
 
 ## Credits
 
-**Thanks to [Xammand/2011-Roblox](https://github.com/Xammand/2011-Roblox), since yeah I made mine off his.**
+**Big thanks to [Xammand/2011-Roblox](https://github.com/Xammand/2011-Roblox), since yeah I made mine off his.**
+- Youtube for showing logged in pages
+- Wayback machine of course
+- Some Roblox revivals for reference (Rolegacy)
 
 ## funni stuff below, heh
 
