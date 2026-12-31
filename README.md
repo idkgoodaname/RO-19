@@ -1,5 +1,8 @@
 # RO-19 (soon)
 
+> [!IMPORTANT]
+> RO-19 is a fan project. It is not affiliated with or endorsed by Roblox Corporation.
+
 <img src="Gingerbread_Deluxe_github.gif" alt="Dancing gingerbread with a boombox" width="400">
 
 **RO-19** is a userscript that gives roblox.com a 2019-style look. Made by **Sword**. meow~ :3
@@ -26,9 +29,7 @@
 
 ## Credits
 
-Thanks to [Xammand/2011-Roblox](https://github.com/Xammand/2011-Roblox), since yeah I made mine off his.
-
-  ***RO-19 is a fan project. It is not affiliated with or endorsed by Roblox Corporation.***
+**Thanks to [Xammand/2011-Roblox](https://github.com/Xammand/2011-Roblox), since yeah I made mine off his.**
 
 ## funni stuff below, heh
 
