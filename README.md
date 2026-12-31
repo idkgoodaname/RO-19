@@ -28,6 +28,7 @@
 - Made for PC no mobile sory! 
 - Roblox changes its site and APIs **ALOT**, so some pages may break, dm **@cav7** on discord if something scary and bad happens
 - The Avatar page will be a bit glitchy so sorry :/
+- No, I will not hack you, this is not a beamer you can check it with AI idc
 
 ## Credits
 
