@@ -3,7 +3,7 @@
 > [!IMPORTANT]
 > RO-19 is a fan project. It is not affiliated with or endorsed by Roblox Corporation.
 
-<img src="RO-19-white.png" alt="RO-19" width="700">
+<img src="RO-19-white.png" alt="RO-19" width="750">
 
 **RO-19** is a userscript that gives roblox.com a 2019-style look. Made by **Sword**. meow~ :3
 
@@ -37,4 +37,5 @@
 - update every 1 month heh, yk what i mean :3
 - why did the chicken cross the road? to get to the other side heh but seriously **RIP** wikipedia
 - gingerbread
-<img src="Gingerbread_Deluxe_github.gif" alt="gingerbread" width="600">
+
+<img src="Gingerbread_Deluxe_github.gif" alt="gingerbread" width="500">
