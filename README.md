@@ -1,6 +1,6 @@
 # RO-19 (soon)
 
-<img src="Gingerbread_Deluxe_github.gif" alt="Dancing gingerbread with a boombox" width="220">
+<img src="Gingerbread_Deluxe_github.gif" alt="Dancing gingerbread with a boombox" width="400">
 
 **RO-19** is a userscript that gives roblox.com a 2019-style look. Made by **Sword**. meow~ :3
 
