@@ -1,4 +1,4 @@
-# RO-19
+# RO-19 (soon)
 
 <img src="Gingerbread_Deluxe_github.gif" alt="Dancing gingerbread with a boombox" width="220">
 
@@ -22,10 +22,17 @@
 
 - Made for PC no mobile sory! 
 - Roblox changes its site and APIs **ALOT**, so some pages may break, dm **@cav7** on discord if something scary and bad happens
-- The Avatar page changes what your account is really wearing.
+- The Avatar page will be a bit glitchy so sorry :/
 
 ## Credits
 
 Thanks to [Xammand/2011-Roblox](https://github.com/Xammand/2011-Roblox), since yeah I made mine off his.
 
- ## RO-19 is a fan project. It is not affiliated with or endorsed by Roblox Corporation.
+  ***RO-19 is a fan project. It is not affiliated with or endorsed by Roblox Corporation.***
+
+## funni stuff below, heh
+
+- roblox PLEASE stop changing apis and sites **I BEG YOU** PLEASE
+- update every 1 month heh, yk what i mean :3
+- why did the chicken cross the road? to get to the other side heh but seriously **RIP** wikipedia
+- gingerbread
